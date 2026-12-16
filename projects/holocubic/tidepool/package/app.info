@@ -1,0 +1,10 @@
+name = Tidepool
+name_zh = 赛博鱼缸
+entry = main.lua
+icon = main.png
+version = 1.0.1
+kind = app
+category = media
+catalog_scope = community
+description = A pearl betta and its shoal. Left, up or right to feed, down for moonlight.
+description_zh = 白斗鱼和它的伙伴。左、上、右投喂，下键切换月光。

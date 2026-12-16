@@ -6,5 +6,6 @@
 | 设备 | 应用 | 部署方式 |
 | --- | --- | --- |
 | HoloCubic | [Fireworks 烟花](holocubic/fireworks/) | Lua 应用包，复制到 SD 卡或通过 DevTools 上传 |
+| HoloCubic | [Tidepool 赛博鱼缸](holocubic/tidepool/) | Lua 应用包，复制到 SD 卡或通过 DevTools 上传 |
 
 创建 PlatformIO 固件工程的方法见[仓库首页](../README.md)。
