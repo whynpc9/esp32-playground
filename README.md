@@ -6,8 +6,9 @@
 - [projects/](projects/) 按 `<设备>/<应用>/` 组织实机项目。
 - [templates/platformio-arduino/](templates/platformio-arduino/) 是可以独立编译的串口示例，默认开发板为 `esp32dev`。
 - [scripts/new_project.py](scripts/new_project.py) 从模板生成新项目，不覆盖已有目录。
+- 使用 Cubic Control 的 HoloCubic 可直接运行 SD 卡上的 Lua 应用。用 [`$holocubic-dev`](.agents/skills/holocubic-dev/SKILL.md) 开发、打包和验证，实机项目见[设备列表](projects/README.md)。
 
-## 准备开发环境
+## 准备 PlatformIO 开发环境
 
 已安装 PlatformIO Core 时可以直接使用 `pio`。也可以在仓库根目录创建虚拟环境，CI 使用 Python 3.12。
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HoloCubic 应用开发"
+  short_description: "开发、打包和验证 HoloCubic 上的 Lua 与 LVGL 应用"
+  default_prompt: "用 $holocubic-dev 为 HoloCubic 开发一个独立的 Lua 应用，检查运行效果并生成安装包。"
