@@ -1,0 +1,25 @@
+# PlatformIO / ESP-IDF
+.pio/
+.platformio/
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+compile_commands.json
+
+# Local tools and editors
+.venv/
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+
+# Per-device configuration and credentials
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.hpp
+*.local.ini
+*.key
+*.pem

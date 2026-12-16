@@ -1,0 +1,28 @@
+name: Build firmware
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  platformio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Build starter and device projects
+        shell: bash
+        run: |
+          shopt -s nullglob
+          for config in templates/platformio-arduino/platformio.ini projects/*/*/platformio.ini; do
+            pio run -d "$(dirname "$config")"
+          done
